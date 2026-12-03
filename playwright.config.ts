@@ -3,13 +3,15 @@ import { defineConfig, devices } from '@playwright/test';
 export default defineConfig({
   testDir: './tests/scripts',
   fullyParallel: true,
-  // This is a live production website, so keep the load on it low.
+  // The demo is a shared public server: keep the load low and allow for slow pages.
   workers: 2,
-  timeout: 60_000,
-  expect: { timeout: 15_000 },
+  timeout: 120_000,
+  expect: { timeout: 30_000 },
   reporter: [['list'], ['html', { open: 'never' }]],
   use: {
-    baseURL: process.env.BASE_URL ?? 'https://orangehrm.com',
+    baseURL: process.env.BASE_URL ?? 'https://opensource-demo.orangehrmlive.com',
+    navigationTimeout: 60_000,
+    actionTimeout: 30_000,
     trace: 'retain-on-failure',
     screenshot: 'only-on-failure',
   },
