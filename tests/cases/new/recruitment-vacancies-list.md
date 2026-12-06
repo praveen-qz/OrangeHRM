@@ -9,7 +9,7 @@ steps:
   - action: 'Open Recruitment > Vacancies'
     expected: 'The Vacancies page is shown'
   - action: 'Check the list'
-    expected: 'Vacancies or 'No Records Found' are shown'
+    expected: 'Vacancies or "No Records Found" are shown'
 tags:
   - regression
   - recruitment

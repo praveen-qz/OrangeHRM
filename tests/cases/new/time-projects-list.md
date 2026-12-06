@@ -9,7 +9,7 @@ steps:
   - action: 'Open Time > Project Info > Projects'
     expected: 'The Projects page is shown'
   - action: 'Check the list'
-    expected: 'The list or 'No Records Found' is shown'
+    expected: 'The list or "No Records Found" is shown'
 tags:
   - regression
   - time
