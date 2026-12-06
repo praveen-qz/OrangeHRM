@@ -12,5 +12,5 @@ environments:
     baseUrl: https://opensource-demo.orangehrmlive.com/
     credentials: {}
 policies:
-  trustMode: suggest
+  trustMode: observe
 connectors: {}
