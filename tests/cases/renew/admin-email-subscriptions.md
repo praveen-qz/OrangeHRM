@@ -1,15 +1,15 @@
 ---
-id: admin-languages-list
-title: 'Languages list is displayed'
+id: admin-email-subscriptions
+title: 'Email subscriptions list is displayed'
 persona: default
 preconditions:
   - 'OrangeHRM demo is reachable at env: BASE_URL (https://opensource-demo.orangehrmlive.com)'
   - 'Signed in with the demo account shown on the login page (Admin)'
 steps:
-  - action: 'Open Admin > Qualifications > Languages'
-    expected: 'The Languages page is shown'
+  - action: 'Open Admin > Configuration > Email Subscriptions'
+    expected: 'The Email Subscriptions page is shown'
   - action: 'Check the list'
-    expected: 'Languages are listed'
+    expected: 'Notification types are listed with toggles'
 tags:
   - regression
   - admin

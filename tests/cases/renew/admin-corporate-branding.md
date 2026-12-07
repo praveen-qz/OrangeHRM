@@ -1,15 +1,15 @@
 ---
-id: admin-education-list
-title: 'Education list is displayed'
+id: admin-corporate-branding
+title: 'Corporate Branding page is displayed'
 persona: default
 preconditions:
   - 'OrangeHRM demo is reachable at env: BASE_URL (https://opensource-demo.orangehrmlive.com)'
   - 'Signed in with the demo account shown on the login page (Admin)'
 steps:
-  - action: 'Open Admin > Qualifications > Education'
-    expected: 'The Education page is shown'
-  - action: 'Check the list'
-    expected: 'Education levels are listed'
+  - action: 'Open Admin > Corporate Branding'
+    expected: 'The Corporate Branding page is shown'
+  - action: 'Check the form'
+    expected: 'Color and image upload fields are shown'
 tags:
   - regression
   - admin
