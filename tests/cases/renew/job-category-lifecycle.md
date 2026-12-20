@@ -1,14 +1,14 @@
 ---
-id: membership-lifecycle
-title: 'Membership can be added, kept unique, renamed and deleted'
+id: job-category-lifecycle
+title: 'Job category can be added, kept unique, renamed and deleted'
 persona: default
 preconditions:
   - 'OrangeHRM demo is reachable at env: BASE_URL (https://opensource-demo.orangehrmlive.com)'
   - 'Signed in with the demo account shown on the login page (Admin)'
 steps:
-  - action: 'Open Admin > Qualifications > Memberships, click Add, then click Save with the form empty'
+  - action: 'Open Admin > Job > Job Categories, click Add, then click Save with the form empty'
     expected: '"Required" is shown under Name'
-  - action: 'Enter a unique membership name and click Save'
+  - action: 'Enter a unique job category name and click Save'
     expected: '"Successfully Saved" is shown and the new name is listed'
   - action: 'Click Add and enter the same name again'
     expected: '"Already exists" is shown under Name'

@@ -1,14 +1,14 @@
 ---
-id: skill-lifecycle
-title: 'Skill can be added, kept unique, renamed and deleted'
+id: nationality-lifecycle
+title: 'Nationality can be added, kept unique, renamed and deleted'
 persona: default
 preconditions:
   - 'OrangeHRM demo is reachable at env: BASE_URL (https://opensource-demo.orangehrmlive.com)'
   - 'Signed in with the demo account shown on the login page (Admin)'
 steps:
-  - action: 'Open Admin > Qualifications > Skills, click Add, then click Save with the form empty'
+  - action: 'Open Admin > Nationalities, click Add, then click Save with the form empty'
     expected: '"Required" is shown under Name'
-  - action: 'Enter a unique skill name and click Save'
+  - action: 'Enter a unique nationality name and click Save'
     expected: '"Successfully Saved" is shown and the new name is listed'
   - action: 'Click Add and enter the same name again'
     expected: '"Already exists" is shown under Name'
