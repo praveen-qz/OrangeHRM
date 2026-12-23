@@ -1,5 +1,5 @@
 ---
-id: vacancy-required-fields
+id: vacancy-required-fields-renew
 title: 'Add Vacancy requires name, job title and hiring manager'
 persona: default
 preconditions:
